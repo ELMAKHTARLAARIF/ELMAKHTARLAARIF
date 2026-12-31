@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="ELMAKHTAR LAARIF - Java Developer, Backend Developer, Problem Solver">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0b10"/><stop offset=".55" stop-color="#050505"/><stop offset="1" stop-color="#1a0006"/>
+  </linearGradient>
+  <radialGradient id="moon"><stop stop-color="#ff8a8a"/><stop offset=".55" stop-color="#e0001e"/><stop offset="1" stop-color="#3d000a"/></radialGradient>
+  <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#3a3542"/><stop offset=".42" stop-color="#08080d"/><stop offset="1" stop-color="#1c0007"/>
+  </linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1">
+    <stop stop-color="#f6c8bc"/><stop offset="1" stop-color="#8a525c"/>
+  </linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#ff2020" stop-opacity="0"/><stop offset=".5" stop-color="#ff3030"/><stop offset="1" stop-color="#ff2020" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="frame"><rect x="4" y="4" width="1192" height="452" rx="18"/></clipPath>
+  <style>
+    .name{font:italic 800 57px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:1px}
+    .sub{font:600 21px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:2px}
+    .term{font:19px 'Consolas','Courier New',monospace}
+    .script{font:italic 700 31px 'Segoe Script','Brush Script MT',cursive}
+    @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes eyeglow{0%,100%{opacity:.65}50%{opacity:1}}
+    @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.95}100%{transform:translateY(-330px);opacity:0}}
+    @keyframes scan{0%{transform:translateY(-60px)}100%{transform:translateY(520px)}}
+    @keyframes dashmove{to{stroke-dashoffset:-240}}
+    @keyframes line1{0%{opacity:0;transform:translateX(-8px)}6%,92%{opacity:1;transform:translateX(0)}98%,100%{opacity:0}}
+    @keyframes line2{0%,22%{opacity:0;transform:translateX(-8px)}28%,92%{opacity:1;transform:translateX(0)}98%,100%{opacity:0}}
+    @keyframes line3{0%,44%{opacity:0;transform:translateX(-8px)}50%,92%{opacity:1;transform:translateX(0)}98%,100%{opacity:0}}
+    @keyframes ringpulse{0%{r:54;opacity:.8}100%{r:78;opacity:0}}
+    .char{animation:floaty 5s ease-in-out infinite}
+    .moonpulse{animation:pulse 3.2s ease-in-out infinite}
+    .eyes{animation:eyeglow 1.8s ease-in-out infinite}
+    .cursor{animation:blink 1s steps(1) infinite}
+    .scanline{animation:scan 7s linear infinite}
+    .borderline{stroke-dasharray:120 120;animation:dashmove 6s linear infinite}
+    .t1{animation:line1 9s ease-in-out infinite}.t2{animation:line2 9s ease-in-out infinite}.t3{animation:line3 9s ease-in-out infinite}
+    .p{animation:rise 6s linear infinite}
+    .ring{animation:ringpulse 2.6s ease-out infinite}
+  </style>
+</defs>
+
+<rect width="1200" height="460" fill="url(#bg)"/>
+<g clip-path="url(#frame)">
+  <!-- city silhouette, right -->
+  <path d="M760 460V300h38v-70h30v50h26V210h34v90h30v-55h28v75h34V190h30v120h28v-60h32v80h30v-45h28v175Z" fill="#0d0508"/>
+  <path d="M760 460V300h38v-70h30v50h26V210h34v90h30v-55h28v75h34V190h30v120h28v-60h32v80h30v-45h28v175" fill="none" stroke="#5c0a16" stroke-width="2"/>
+  <g fill="#ff2a3c" opacity=".8">
+    <rect x="812" y="250" width="5" height="7"/><rect x="895" y="235" width="5" height="7"/><rect x="985" y="215" width="5" height="7"/>
+    <rect x="1060" y="275" width="5" height="7"/><rect x="1130" y="310" width="5" height="7"/><rect x="940" y="320" width="5" height="7"/>
+  </g>
+  <!-- red moon -->
+  <circle class="moonpulse" cx="105" cy="82" r="74" fill="url(#moon)" filter="url(#glow)"/>
+  <!-- rising ember particles -->
+  <g fill="#ff3040">
+    <circle class="p" cx="470" cy="440" r="3" style="animation-delay:0s"/>
+    <circle class="p" cx="620" cy="450" r="2.4" style="animation-delay:1.4s"/>
+    <circle class="p" cx="790" cy="445" r="3.2" style="animation-delay:2.6s"/>
+    <circle class="p" cx="950" cy="452" r="2.2" style="animation-delay:.8s"/>
+    <circle class="p" cx="1080" cy="440" r="3" style="animation-delay:3.6s"/>
+    <circle class="p" cx="540" cy="455" r="2" style="animation-delay:4.4s"/>
+    <circle class="p" cx="700" cy="448" r="2.6" style="animation-delay:5.1s"/>
+  </g>
+
+  <!-- hooded character, matching the reference -->
+  <g class="char" transform="translate(6,26) scale(0.62)">
+    <path d="M65 700 Q40 530 48 355 Q40 190 155 76 Q245 -10 365 35 Q510 72 558 224 Q596 370 580 700Z" fill="url(#hood)" stroke="#c40d27" stroke-width="9"/>
+    <path d="M85 565 Q48 340 138 175 Q208 52 335 58 Q465 62 522 196 Q575 320 536 555 Q460 464 332 466 Q190 463 85 565Z" fill="#09090e" stroke="#6b1220" stroke-width="8"/>
+    <path d="M118 342 Q96 191 211 110 Q322 29 434 114 Q513 172 520 319 Q477 268 434 249 Q365 197 289 227 Q204 250 118 342Z" fill="#1b1820" stroke="#e01630" stroke-width="5"/>
+    <path d="M137 292 Q92 204 174 126 L149 65 233 113 251 36 297 98 357 24 368 108 436 75 414 146 489 148 443 204 483 260 415 251 384 326 335 263 281 333 253 266 188 331Z" fill="#08090e" stroke="#2e2933" stroke-width="8"/>
+    <path d="M164 242 Q205 123 306 103 Q390 85 458 176 L426 188 389 160 405 222 360 195 335 248 299 195 268 254 231 212Z" fill="#121119" stroke="#662a36" stroke-width="5"/>
+    <path d="M193 193 Q260 122 353 130 M222 224 Q302 153 402 174" fill="none" stroke="#5d5763" stroke-width="5"/>
+    <path d="M188 260 Q284 197 427 256 L414 393 Q386 466 315 482 Q239 458 207 393Z" fill="url(#skin)" stroke="#3a1119" stroke-width="7"/>
+    <path d="M174 284 Q183 204 246 168 L230 256 294 187 284 272 353 171 345 277 411 210 395 302 445 278 419 337 372 319 329 352 282 315 235 349 201 325Z" fill="#08090d" stroke="#221d28" stroke-width="6"/>
+    <path d="M218 346 Q258 310 303 340 Q270 372 226 360Z M333 339 Q377 306 411 337 L401 359 Q365 370 333 339Z" fill="#08080b"/>
+    <g class="eyes" filter="url(#glow)">
+      <path d="M231 347 Q264 326 292 342 Q264 361 237 355Z M347 341 Q378 322 401 340 Q378 359 353 352Z" fill="#ff243c"/>
+      <ellipse cx="265" cy="345" rx="7" ry="13" fill="#fff"/><ellipse cx="376" cy="343" rx="7" ry="13" fill="#fff"/>
+    </g>
+    <path d="M207 365 Q314 388 420 361 L409 436 Q365 478 312 480 Q250 463 219 431Z" fill="#07070a" stroke="#571a26" stroke-width="5"/>
+    <path d="M230 387 L302 400 M338 400 L401 383" stroke="#8d2a3a" stroke-width="3"/>
+    <path d="M385 485 Q412 442 442 432 Q462 428 468 447 L451 478 Q485 479 490 498 Q492 515 469 523 L431 520 Q413 548 383 542 L358 523Z" fill="url(#skin)" stroke="#40151c" stroke-width="7"/>
+    <path d="M424 474 Q450 458 468 467 M420 492 Q452 481 476 490" fill="none" stroke="#7a3e49" stroke-width="5"/>
+    <path d="M38 700 Q46 568 115 510 L208 455 310 510 390 455 500 508 Q576 571 592 700Z" fill="#111116" stroke="#a50b22" stroke-width="10"/>
+    <path d="M205 459 L310 511 389 455 435 700 165 700Z" fill="#1b1920" stroke="#57121e" stroke-width="6"/>
+    <path d="M310 512 L310 700" stroke="#d60e2b" stroke-width="5"/>
+    <path d="M90 555 L205 522 246 572 170 616 95 605Z" fill="#0a0a0e" stroke="#7d1c2b" stroke-width="6"/>
+    <circle cx="167" cy="568" r="29" fill="#111" stroke="#948d97" stroke-width="4"/>
+    <path d="M148 568 Q167 543 188 563 Q198 579 179 589 L169 578 160 589 Q144 585 148 568Z" fill="#e2dce1"/>
+    <path d="M420 553 L502 581 M400 578 L483 611" stroke="#f01a36" stroke-width="5"/>
+    <path d="M58 660 L128 635 M500 652 L560 672" stroke="#ff203b" stroke-width="5"/>
+  </g>
+
+  <!-- name -->
+  <text class="name" x="425" y="98" fill="#ffffff">ELMAKHTAR<tspan fill="#ff1e2e">LAARIF</tspan></text>
+  <text class="sub" x="428" y="140" fill="#f2f2f2">Java Developer <tspan fill="#ff1e2e">|</tspan> Backend Developer <tspan fill="#ff1e2e">|</tspan> Problem Solver</text>
+
+  <!-- GitHub mark in pulsing red ring -->
+  <circle class="ring" cx="1108" cy="82" r="54" fill="none" stroke="#ff1e2e" stroke-width="2"/>
+  <circle cx="1108" cy="82" r="54" fill="#050505" stroke="#ff1e2e" stroke-width="3" filter="url(#glow)"/>
+  <g fill="#ffffff" transform="translate(1076,50) scale(2.67)">
+    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+  </g>
+
+  <!-- terminal -->
+  <rect x="428" y="172" width="572" height="118" rx="10" fill="#07070c" fill-opacity=".92" stroke="#8d0f20" stroke-width="2"/>
+  <path d="M428 182 a10 10 0 0 1 10-10 h552 a10 10 0 0 1 10 10 v6 H428Z" fill="#140309"/>
+  <circle cx="450" cy="180" r="5" fill="#ff1e2e"/><circle cx="470" cy="180" r="5" fill="#5c0a16"/><circle cx="490" cy="180" r="5" fill="#5c0a16"/>
+  <text class="term t1" x="452" y="222" fill="#eeeeee"><tspan fill="#ff3040">&gt;</tspan> Building scalable solutions...</text>
+  <text class="term t2" x="452" y="252" fill="#eeeeee"><tspan fill="#ff3040">&gt;</tspan> Turning ideas into reality...</text>
+  <text class="term t3" x="452" y="282" fill="#eeeeee"><tspan fill="#ff3040">&gt;</tspan> Always learning, always coding... <tspan class="cursor" fill="#ff1e2e">▌</tspan></text>
+
+  <text class="script" x="1152" y="352" text-anchor="end" fill="#ff2438" filter="url(#glow)">Code. Build. Innovate.</text>
+
+  <!-- scanline + bottom beam -->
+  <rect class="scanline" x="0" y="0" width="1200" height="46" fill="#ff1e2e" opacity=".05"/>
+  <rect x="0" y="446" width="1200" height="4" fill="url(#beam)"/>
+</g>
+<rect x="4" y="4" width="1192" height="452" rx="18" fill="none" stroke="#3d000a" stroke-width="3"/>
+<rect class="borderline" x="4" y="4" width="1192" height="452" rx="18" fill="none" stroke="#ff1e2e" stroke-width="3" opacity=".85"/>
+</svg>

@@ -1,115 +1,144 @@
 <div align="center">
 
-<table><tr>
-<td width="34%" align="center" valign="middle">
-<img width="100%" src="assets/red-agent.svg" alt="Hooded anime developer with red eyes in black and red cyberpunk style"/>
-</td>
-<td width="66%" align="center" valign="middle">
-<h1><em>ELMAKHTAR<span style="color:#ff2020">LAARIF</span></em></h1>
-<h3>Java Developer　|　Backend Developer　|　Problem Solver</h3>
-<br/>
-<table><tr><td align="left">
-<code>&gt; Building scalable solutions...</code><br/>
-<code>&gt; Turning ideas into reality...</code><br/>
-<code>&gt; Always learning, always coding... ▌</code>
-</td></tr></table>
-<br/>
-<a href="https://github.com/ELMAKHTARLAARIF"><img src="https://img.shields.io/badge/GitHub-Profile-ff2020?style=for-the-badge&logo=github&logoColor=white&labelColor=101010" alt="GitHub profile"/></a>
-<br/><br/><strong><em>Code. Build. Innovate.</em></strong>
-</td></tr></table>
+<img width="100%" src="assets/hero.svg" alt="ELMAKHTAR LAARIF — Java Developer | Backend Developer | Problem Solver. Code. Build. Innovate."/>
 
----
+<img width="100%" src="assets/divider.svg" alt=""/>
 
 ## 🔻 TECH STACK
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,angular,ts,mysql,postgres,docker,git,github,vscode&theme=dark" alt="Java, Spring Boot, Angular, TypeScript, MySQL, PostgreSQL, Docker, Git, GitHub and VS Code"/>
+<img src="https://skillicons.dev/icons?i=java,spring,angular,ts,php,laravel,mysql,docker,git,github,vscode&theme=dark" alt="Java, Spring Boot, Angular, TypeScript, PHP, Laravel, MySQL, Docker, Git, GitHub and VS Code"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=ff3030" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=ff3030" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Angular-111111?style=for-the-badge&logo=angular&logoColor=ff3030" alt="Angular"/>
+<img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=ff3030" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=ff3030" alt="MySQL"/>
+<img src="https://img.shields.io/badge/PHP_·_Laravel-111111?style=for-the-badge&logo=laravel&logoColor=ff3030" alt="PHP and Laravel"/>
+<img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=ff3030" alt="Docker"/>
+
+<img width="100%" src="assets/divider.svg" alt=""/>
+
 </div>
 
----
+<table>
+<tr>
+<td width="25%" valign="top">
 
-<table><tr>
-<td width="24%" valign="top">
 ## 🔻 ABOUT ME
 
-Passionate Software Engineer with a strong focus on Java, Spring Boot and modern web technologies.
+Software developer focused on **Java & Spring Boot** backends and **Angular** frontends, with **PHP/Laravel** projects in my toolbox too.
 
-I love building efficient, scalable and innovative solutions.
+🎓 Université Mohammed VI Polytechnique
+
+🇲🇦 Morocco
 
 **Dream Big. Code Bigger.** 🚀
+
 </td>
-<td width="60%" valign="top">
+<td width="55%" valign="top">
+
 ## 🔻 GITHUB STATISTICS
 
 <div align="center">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=ELMAKHTARLAARIF&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff3030&icon_color=ff3030&text_color=eeeeee&ring_color=ff3030" alt="GitHub statistics"/>
-<img width="100%" src="assets/yearly-commits.svg" alt="Yearly GitHub commit activity"/>
+
+<img width="100%" src="https://streak-stats.demolab.com/?user=ELMAKHTARLAARIF&hide_border=true&background=0D0D0D&ring=FF3030&fire=FF1E2E&currStreakLabel=FF5060&sideLabels=EEEEEE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ELMAKHTARLAARIF&bg_color=0d0d0d&color=ff5060&line=ff1e2e&point=ffffff&area=true&area_color=5c0a16&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+
+<img src="https://komarev.com/ghpvc/?username=ELMAKHTARLAARIF&label=Profile%20views&color=ff1e2e&style=flat-square" alt="Profile views"/>
+
 </div>
+
 </td>
-<td width="16%" valign="top">
+<td width="20%" valign="top">
+
 ## 🔻 MY JOURNEY
 
-🔴 **2022**  Started my developer journey
+🔴 **2024**
+Joined GitHub
 
-🔴 **2023**  Deepened my Java and Spring skills
+🔴 **2025**
+YouCode projects — C, web & PHP
 
-🔴 **2024**  Built amazing projects
+🔴 **2026**
+Laravel apps, then Java / Spring Boot + Angular
 
-🔴 **2025**  Growing in tech and open source
+🔴 **Now**
+Building JibMeak & more
 
-🔴 **2026**  Building what comes next
 </td>
-</tr></table>
+</tr>
+</table>
 
----
+<div align="center">
+
+<img width="100%" src="assets/divider.svg" alt=""/>
 
 ## 🔻 FEATURED PROJECTS
 
-<table><tr>
+</div>
+
+<table>
+<tr>
 <td width="25%" valign="top">
+
 ### 📅 EventPro
-Modern event management platform with Angular.
+
+Event management backend — Java, Gradle, Docker & Jenkins.
+
 [View project →](https://github.com/ELMAKHTARLAARIF/EventPro)
-<sub>Angular · TypeScript</sub>
+
+<sub>Java · Docker · Jenkins</sub>
+
 </td>
 <td width="25%" valign="top">
+
 ### ❤️ Clinic Manager
-A complete clinic management system with Java Spring Boot.
+
+Clinic management system built with Java and SQL.
+
 [View project →](https://github.com/ELMAKHTARLAARIF/Clinic-Manager)
+
 <sub>Java · Spring Boot</sub>
+
 </td>
 <td width="25%" valign="top">
-### ⚙️ GestiCore
-Business management solution for modern companies.
-[View project →](https://github.com/ELMAKHTARLAARIF/GestiCore)
-<sub>Java · Spring Boot</sub>
+
+### 🚚 JibMeak
+
+Collaborative intercity delivery & purchasing platform with real-time GPS tracking.
+
+[View project →](https://github.com/ELMAKHTARLAARIF/JibMeak)
+
+<sub>Spring Boot · Angular</sub>
+
 </td>
 <td width="25%" valign="top">
+
 ### 💻 Portfolio
+
 My personal portfolio website showcasing my work.
+
 [View project →](https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio)
-<sub>React · Tailwind</sub>
-</td></tr></table>
 
----
+<sub>Angular · TypeScript</sub>
 
-<table><tr>
-<td width="72%" align="center" valign="middle">
-## “Code is not just about writing programs,
-## it's about building a better future.”
-
-**— ELMAKHTARLAARIF**
 </td>
-<td width="28%" align="center" valign="middle">
-## 🏆 Keep coding...
-
-The best is yet to come!
-</td></tr></table>
+</tr>
+</table>
 
 <div align="center">
+
+<img width="100%" src="assets/footer.svg" alt="Code is not just about writing programs, it's about building a better future. — ELMAKHTARLAARIF"/>
+
+<br/>
+
 <a href="https://github.com/ELMAKHTARLAARIF"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/ELMAKHTARLAARIF?tab=repositories"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff2020?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010" alt="Connect"/></a>
-<a href="https://github.com/ELMAKHTARLAARIF?tab=repositories"><img src="https://img.shields.io/badge/YouTube-Channel-ff2020?style=for-the-badge&logo=youtube&logoColor=white&labelColor=101010" alt="YouTube"/></a>
+<a href="https://github.com/ELMAKHTARLAARIF?tab=repositories"><img src="https://img.shields.io/badge/Repositories-ff1e2e?style=for-the-badge&logo=github&logoColor=white&labelColor=101010" alt="Repositories"/></a>
+<a href="https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio"><img src="https://img.shields.io/badge/Portfolio-ff1e2e?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101010" alt="Portfolio"/></a>
 
 <sub>© ELMAKHTARLAARIF · Built with curiosity, consistency, and code.</sub>
+
 </div>

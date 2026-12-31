@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Code is not just about writing programs, it is about building a better future. Keep coding, the best is yet to come.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0b10"/><stop offset=".6" stop-color="#050505"/><stop offset="1" stop-color="#1a0006"/>
+  </linearGradient>
+  <radialGradient id="moon"><stop stop-color="#ff8a8a"/><stop offset=".55" stop-color="#e0001e"/><stop offset="1" stop-color="#3d000a"/></radialGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="frame"><rect x="4" y="4" width="1192" height="222" rx="18"/></clipPath>
+  <style>
+    .quote{font:italic 600 30px Georgia,'Times New Roman',serif}
+    .sig{font:700 19px 'Segoe UI',Arial,sans-serif;letter-spacing:3px}
+    .keep{font:italic 700 24px 'Segoe UI',Arial,sans-serif}
+    @keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+    @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.95}100%{transform:translateY(-170px);opacity:0}}
+    @keyframes dashmove{to{stroke-dashoffset:-240}}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    .moonpulse{animation:pulse 3.2s ease-in-out infinite}
+    .p{animation:rise 6s linear infinite}
+    .borderline{stroke-dasharray:120 120;animation:dashmove 6s linear infinite}
+    .trophy{animation:bob 3s ease-in-out infinite}
+  </style>
+</defs>
+<rect width="1200" height="230" fill="url(#bg)"/>
+<g clip-path="url(#frame)">
+  <circle class="moonpulse" cx="150" cy="72" r="52" fill="url(#moon)" filter="url(#glow)"/>
+  <!-- mountains -->
+  <path d="M0 230 L90 140 L150 185 L235 105 L320 185 L395 135 L470 230Z" fill="#0d0508"/>
+  <path d="M0 230 L90 140 L150 185 L235 105 L320 185 L395 135 L470 230" fill="none" stroke="#7d0d1d" stroke-width="2"/>
+  <path d="M205 132 L235 105 L266 132 L248 124 L235 136 L222 124Z" fill="#e8e2e4" opacity=".85"/>
+  <!-- torii gate -->
+  <g fill="#12040a" stroke="#c40d27" stroke-width="3">
+    <path d="M96 118 Q150 104 204 118 L198 132 Q150 120 102 132Z"/>
+    <rect x="108" y="140" width="84" height="8"/>
+    <rect x="118" y="128" width="10" height="86"/>
+    <rect x="172" y="128" width="10" height="86"/>
+    <rect x="145" y="128" width="10" height="22"/>
+  </g>
+  <g fill="#ff3040">
+    <circle class="p" cx="520" cy="220" r="2.6" style="animation-delay:.4s"/>
+    <circle class="p" cx="700" cy="225" r="2.2" style="animation-delay:2.1s"/>
+    <circle class="p" cx="880" cy="218" r="3" style="animation-delay:3.4s"/>
+    <circle class="p" cx="1030" cy="224" r="2.4" style="animation-delay:1.2s"/>
+  </g>
+  <text class="quote" x="655" y="88" text-anchor="middle" fill="#f5f5f5">“Code is not just about writing programs,</text>
+  <text class="quote" x="655" y="128" text-anchor="middle" fill="#f5f5f5">it's about building a better future.”</text>
+  <text class="sig" x="655" y="172" text-anchor="middle" fill="#ff2438">— ELMAKHTARLAARIF</text>
+  <!-- trophy -->
+  <g class="trophy" transform="translate(1058,58)">
+    <path d="M10 0h52v14c0 20-11 34-26 34S10 34 10 14Z" fill="#1a050a" stroke="#ffb02e" stroke-width="3"/>
+    <path d="M10 6H-6c0 16 8 26 20 28M62 6h16c0 16-8 26-20 28" fill="none" stroke="#ffb02e" stroke-width="3"/>
+    <path d="M36 48v14M18 76h36M24 62h24v14H24Z" fill="#1a050a" stroke="#ffb02e" stroke-width="3"/>
+    <path d="M36 10l4.5 9 10 1.4-7.2 7 1.7 9.9L36 32.6l-9 4.7 1.7-9.9-7.2-7 10-1.4Z" fill="#ffb02e"/>
+  </g>
+  <text class="keep" x="1094" y="168" text-anchor="middle" fill="#ffffff">Keep coding...</text>
+  <text x="1094" y="196" text-anchor="middle" fill="#ff8a94" font-family="'Segoe UI',Arial,sans-serif" font-size="16">The best is yet to come!</text>
+</g>
+<rect x="4" y="4" width="1192" height="222" rx="18" fill="none" stroke="#3d000a" stroke-width="3"/>
+<rect class="borderline" x="4" y="4" width="1192" height="222" rx="18" fill="none" stroke="#ff1e2e" stroke-width="3" opacity=".8"/>
+</svg>

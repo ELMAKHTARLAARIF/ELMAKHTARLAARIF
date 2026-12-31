@@ -1,44 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="700" viewBox="0 0 620 700">
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="700" viewBox="0 0 620 700" role="img" aria-label="Hooded anime developer with glowing red eyes in black and red style">
 <defs>
- <radialGradient id="moon"><stop stop-color="#ff7777"/><stop offset=".65" stop-color="#c90016"/><stop offset="1" stop-color="#390009"/></radialGradient>
- <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343039"/><stop offset=".42" stop-color="#08080d"/><stop offset="1" stop-color="#170006"/></linearGradient>
- <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f4c2b6"/><stop offset="1" stop-color="#87505a"/></linearGradient>
- <filter id="redglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="moon"><stop stop-color="#ff8a8a"/><stop offset=".55" stop-color="#e0001e"/><stop offset="1" stop-color="#3d000a"/></radialGradient>
+ <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a3542"/><stop offset=".42" stop-color="#08080d"/><stop offset="1" stop-color="#1c0007"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f6c8bc"/><stop offset="1" stop-color="#8a525c"/></linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  @keyframes pulse{0%,100%{opacity:.72}50%{opacity:1}}
+  @keyframes eyeglow{0%,100%{opacity:.6}50%{opacity:1}}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.95}100%{transform:translateY(-520px);opacity:0}}
+  .char{animation:floaty 5s ease-in-out infinite}
+  .moonpulse{animation:pulse 3.2s ease-in-out infinite}
+  .eyes{animation:eyeglow 1.8s ease-in-out infinite}
+  .p{animation:rise 7s linear infinite}
+ </style>
 </defs>
-<rect width="620" height="700" fill="#080608"/>
-<circle cx="175" cy="145" r="125" fill="url(#moon)" opacity=".88" filter="url(#redglow)"/>
+<rect width="620" height="700" fill="#070609"/>
+<circle class="moonpulse" cx="175" cy="145" r="125" fill="url(#moon)" filter="url(#glow)"/>
 <path d="M0 550 L80 485 125 525 180 455 230 520 290 470 355 540 430 485 500 535 620 460V700H0Z" fill="#17080d"/>
-<path d="M25 625 L120 575 200 615 275 560 360 625 470 570 590 620" fill="none" stroke="#8d101f" stroke-width="3"/>
-<!-- hood silhouette -->
-<path d="M65 700 Q40 530 48 355 Q40 190 155 76 Q245 -10 365 35 Q510 72 558 224 Q596 370 580 700Z" fill="url(#hood)" stroke="#a10a20" stroke-width="9"/>
-<path d="M85 565 Q48 340 138 175 Q208 52 335 58 Q465 62 522 196 Q575 320 536 555 Q460 464 332 466 Q190 463 85 565Z" fill="#09090e" stroke="#5b111d" stroke-width="8"/>
-<!-- hood inner rim -->
-<path d="M118 342 Q96 191 211 110 Q322 29 434 114 Q513 172 520 319 Q477 268 434 249 Q365 197 289 227 Q204 250 118 342Z" fill="#1b1820" stroke="#d01630" stroke-width="5"/>
-<!-- hair back and spikes -->
-<path d="M137 292 Q92 204 174 126 L149 65 233 113 251 36 297 98 357 24 368 108 436 75 414 146 489 148 443 204 483 260 415 251 384 326 335 263 281 333 253 266 188 331Z" fill="#08090e" stroke="#2b2730" stroke-width="8"/>
-<path d="M164 242 Q205 123 306 103 Q390 85 458 176 L426 188 389 160 405 222 360 195 335 248 299 195 268 254 231 212Z" fill="#121119" stroke="#5a2630" stroke-width="5"/>
-<path d="M193 193 Q260 122 353 130 M222 224 Q302 153 402 174" fill="none" stroke="#55505a" stroke-width="5"/>
-<!-- face -->
-<path d="M188 260 Q284 197 427 256 L414 393 Q386 466 315 482 Q239 458 207 393Z" fill="url(#skin)" stroke="#3a1119" stroke-width="7"/>
-<!-- hair fringe -->
-<path d="M174 284 Q183 204 246 168 L230 256 294 187 284 272 353 171 345 277 411 210 395 302 445 278 419 337 372 319 329 352 282 315 235 349 201 325Z" fill="#08090d" stroke="#1f1b24" stroke-width="6"/>
-<!-- eyes -->
-<path d="M218 346 Q258 310 303 340 Q270 372 226 360Z M333 339 Q377 306 411 337 L401 359 Q365 370 333 339Z" fill="#08080b"/>
-<path d="M231 347 Q264 326 292 342 Q264 361 237 355Z M347 341 Q378 322 401 340 Q378 359 353 352Z" fill="#ff243c" filter="url(#redglow)"/>
-<ellipse cx="265" cy="345" rx="7" ry="13" fill="#fff"/><ellipse cx="376" cy="343" rx="7" ry="13" fill="#fff"/>
-<!-- mask -->
-<path d="M207 365 Q314 388 420 361 L409 436 Q365 478 312 480 Q250 463 219 431Z" fill="#07070a" stroke="#4d1721" stroke-width="5"/>
-<path d="M230 387 L302 400 M338 400 L401 383" stroke="#7e2634" stroke-width="3"/>
-<!-- hand near chin -->
-<path d="M385 485 Q412 442 442 432 Q462 428 468 447 L451 478 Q485 479 490 498 Q492 515 469 523 L431 520 Q413 548 383 542 L358 523Z" fill="url(#skin)" stroke="#40151c" stroke-width="7"/>
-<path d="M424 474 Q450 458 468 467 M420 492 Q452 481 476 490" fill="none" stroke="#7a3e49" stroke-width="5"/>
-<!-- jacket and shoulders -->
-<path d="M38 700 Q46 568 115 510 L208 455 310 510 390 455 500 508 Q576 571 592 700Z" fill="#111116" stroke="#8b0a1b" stroke-width="10"/>
-<path d="M205 459 L310 511 389 455 435 700 165 700Z" fill="#1b1920" stroke="#4c101a" stroke-width="6"/>
-<path d="M310 512 L310 700" stroke="#b80c25" stroke-width="5"/>
-<path d="M90 555 L205 522 246 572 170 616 95 605Z" fill="#0a0a0e" stroke="#6d1925" stroke-width="6"/>
-<circle cx="167" cy="568" r="29" fill="#111" stroke="#88818a" stroke-width="4"/>
-<path d="M148 568 Q167 543 188 563 Q198 579 179 589 L169 578 160 589 Q144 585 148 568Z" fill="#d6d0d5"/>
-<path d="M420 553 L502 581 M400 578 L483 611" stroke="#e31a35" stroke-width="5"/>
-<path d="M58 660 L128 635 M500 652 L560 672" stroke="#ef203b" stroke-width="5"/>
+<g fill="#ff3040">
+ <circle class="p" cx="90" cy="690" r="3.4" style="animation-delay:0s"/>
+ <circle class="p" cx="250" cy="695" r="2.6" style="animation-delay:2s"/>
+ <circle class="p" cx="430" cy="688" r="3.8" style="animation-delay:3.8s"/>
+ <circle class="p" cx="550" cy="694" r="2.8" style="animation-delay:1.1s"/>
+</g>
+<g class="char">
+    <path d="M65 700 Q40 530 48 355 Q40 190 155 76 Q245 -10 365 35 Q510 72 558 224 Q596 370 580 700Z" fill="url(#hood)" stroke="#c40d27" stroke-width="9"/>
+    <path d="M85 565 Q48 340 138 175 Q208 52 335 58 Q465 62 522 196 Q575 320 536 555 Q460 464 332 466 Q190 463 85 565Z" fill="#09090e" stroke="#6b1220" stroke-width="8"/>
+    <path d="M118 342 Q96 191 211 110 Q322 29 434 114 Q513 172 520 319 Q477 268 434 249 Q365 197 289 227 Q204 250 118 342Z" fill="#1b1820" stroke="#e01630" stroke-width="5"/>
+    <path d="M137 292 Q92 204 174 126 L149 65 233 113 251 36 297 98 357 24 368 108 436 75 414 146 489 148 443 204 483 260 415 251 384 326 335 263 281 333 253 266 188 331Z" fill="#08090e" stroke="#2e2933" stroke-width="8"/>
+    <path d="M164 242 Q205 123 306 103 Q390 85 458 176 L426 188 389 160 405 222 360 195 335 248 299 195 268 254 231 212Z" fill="#121119" stroke="#662a36" stroke-width="5"/>
+    <path d="M193 193 Q260 122 353 130 M222 224 Q302 153 402 174" fill="none" stroke="#5d5763" stroke-width="5"/>
+    <path d="M188 260 Q284 197 427 256 L414 393 Q386 466 315 482 Q239 458 207 393Z" fill="url(#skin)" stroke="#3a1119" stroke-width="7"/>
+    <path d="M174 284 Q183 204 246 168 L230 256 294 187 284 272 353 171 345 277 411 210 395 302 445 278 419 337 372 319 329 352 282 315 235 349 201 325Z" fill="#08090d" stroke="#221d28" stroke-width="6"/>
+    <path d="M218 346 Q258 310 303 340 Q270 372 226 360Z M333 339 Q377 306 411 337 L401 359 Q365 370 333 339Z" fill="#08080b"/>
+    <g class="eyes" filter="url(#glow)">
+      <path d="M231 347 Q264 326 292 342 Q264 361 237 355Z M347 341 Q378 322 401 340 Q378 359 353 352Z" fill="#ff243c"/>
+      <ellipse cx="265" cy="345" rx="7" ry="13" fill="#fff"/><ellipse cx="376" cy="343" rx="7" ry="13" fill="#fff"/>
+    </g>
+    <path d="M207 365 Q314 388 420 361 L409 436 Q365 478 312 480 Q250 463 219 431Z" fill="#07070a" stroke="#571a26" stroke-width="5"/>
+    <path d="M230 387 L302 400 M338 400 L401 383" stroke="#8d2a3a" stroke-width="3"/>
+    <path d="M385 485 Q412 442 442 432 Q462 428 468 447 L451 478 Q485 479 490 498 Q492 515 469 523 L431 520 Q413 548 383 542 L358 523Z" fill="url(#skin)" stroke="#40151c" stroke-width="7"/>
+    <path d="M424 474 Q450 458 468 467 M420 492 Q452 481 476 490" fill="none" stroke="#7a3e49" stroke-width="5"/>
+    <path d="M38 700 Q46 568 115 510 L208 455 310 510 390 455 500 508 Q576 571 592 700Z" fill="#111116" stroke="#a50b22" stroke-width="10"/>
+    <path d="M205 459 L310 511 389 455 435 700 165 700Z" fill="#1b1920" stroke="#57121e" stroke-width="6"/>
+    <path d="M310 512 L310 700" stroke="#d60e2b" stroke-width="5"/>
+    <path d="M90 555 L205 522 246 572 170 616 95 605Z" fill="#0a0a0e" stroke="#7d1c2b" stroke-width="6"/>
+    <circle cx="167" cy="568" r="29" fill="#111" stroke="#948d97" stroke-width="4"/>
+    <path d="M148 568 Q167 543 188 563 Q198 579 179 589 L169 578 160 589 Q144 585 148 568Z" fill="#e2dce1"/>
+    <path d="M420 553 L502 581 M400 578 L483 611" stroke="#f01a36" stroke-width="5"/>
+    <path d="M58 660 L128 635 M500 652 L560 672" stroke="#ff203b" stroke-width="5"/>
+  </g>
 </svg>
