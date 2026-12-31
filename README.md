@@ -1,111 +1,159 @@
-<!-- Animated profile README for ELMAKHTARLAARIF -->
+<!--
+  EL MAKHTAR LAARIF | GitHub Profile
+  Visual identity: midnight black + electric red
+  Live widgets are provided by external README image services.
+-->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+El+Makhtar+Laarif+%F0%9F%91%8B;Java+Developer;Backend+%26+Software+Engineering;Building+useful+things%2C+one+commit+at+a+time." alt="Animated introduction" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:260000,100:ff1e1e&height=230&section=header&text=EL%20MAKHTAR%20LAARIF&fontSize=43&fontColor=ffffff&fontAlignY=38&desc=JAVA%20DEVELOPER%20%7C%20BACKEND%20ENGINEER&descAlignY=59&descSize=15&animation=fadeIn" alt="Black and red animated profile banner" />
 
-<p>
-  <a href="https://github.com/ELMAKHTARLAARIF">
-    <img src="https://komarev.com/ghpvc/?username=ELMAKHTARLAARIF&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-  <a href="https://github.com/ELMAKHTARLAARIF?tab=followers">
-    <img src="https://img.shields.io/github/followers/ELMAKHTARLAARIF?label=Followers&style=social" alt="GitHub followers" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=FF3030&center=true&vCenter=true&width=760&lines=System.out.println(%22Hello%2C+World!%22);Java+%7C+Spring+Boot+%7C+Backend+Development;Designing+clean+APIs+and+reliable+systems;Turning+coffee+into+commits+%E2%98%95" alt="Animated developer tagline" />
 
-### Java Developer · Backend Development · Software Engineering
+<br/>
 
-*Turning ideas into maintainable, practical software.*
+<a href="https://github.com/ELMAKHTARLAARIF">
+  <img src="https://komarev.com/ghpvc/?username=ELMAKHTARLAARIF&label=PROFILE+VIEWS&color=ff2020&style=for-the-badge" alt="Profile views" />
+</a>
+<a href="https://github.com/ELMAKHTARLAARIF?tab=followers">
+  <img src="https://img.shields.io/github/followers/ELMAKHTARLAARIF?label=FOLLOWERS&style=for-the-badge&color=990000&labelColor=101010&logo=github&logoColor=white" alt="GitHub followers" />
+</a>
+<a href="https://github.com/ELMAKHTARLAARIF?tab=repositories">
+  <img src="https://img.shields.io/badge/REPOSITORIES-Explore-ff2020?style=for-the-badge&labelColor=101010&logo=github&logoColor=white" alt="Explore repositories" />
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a developer focused on **Java, backend development, and database-driven applications**. I enjoy turning requirements into practical software, designing clear application structures, and continuously improving code quality.
-
-- ☕ Focused on **Java development** and backend application design.
-- 🧩 Interested in reliable applications and REST-oriented services.
-- 🗄️ Work with relational databases and persistence technologies.
-- 🧪 Value readable code, testing, problem-solving, and continuous learning.
-
-## 🛠️ Tech Stack
+<h2 align="center">▌ WHO AM I?</h2>
 
 <div align="center">
 
-**Languages**
+> **I don't just write code. I build solutions.**
 
-<img src="https://skillicons.dev/icons?i=java,ts,sql" alt="Java, TypeScript and SQL" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven,postgres,mysql" alt="Spring, Hibernate, Maven, PostgreSQL and MySQL" />
-
-**Frontend & Tools**
-
-<img src="https://skillicons.dev/icons?i=angular,threejs,git,github,idea" alt="Angular, Three.js, Git, GitHub and IntelliJ IDEA" />
+I'm El Makhtar Laarif, a developer focused on **Java, backend engineering, and database-driven applications**. I enjoy transforming ideas and requirements into practical software, building clear application structures, and improving code quality through testing and thoughtful design.
 
 </div>
 
-**Also working with:** Spring MVC, Spring Data JPA, H2, JUnit 5, Mockito, JaCoCo, and SonarQube.
+- ☕ Building with **Java** and the Spring ecosystem.
+- ⚙️ Interested in backend architecture and REST-oriented services.
+- 🗄️ Working with relational databases and persistence technologies.
+- 🧪 Focused on clean code, testing, and continuous learning.
 
-## 🚀 Featured Projects
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎟️ <a href="https://github.com/ELMAKHTARLAARIF/EventPro">EventPro</a></h3>
-      <p>Event management application built with <strong>Java 17, Spring Boot, and PostgreSQL</strong>.</p>
-      <p><sub>JPA · H2 · JUnit 5 · Mockito · JaCoCo · SonarQube</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/ELMAKHTARLAARIF/Clinic-Manager">Clinic Manager</a></h3>
-      <p>Clinic management application developed with <strong>Java 17, Maven, Hibernate, and PostgreSQL</strong>.</p>
-      <p><sub>JUnit 5 · Mockito</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/ELMAKHTARLAARIF/GestiCore">GestiCore</a></h3>
-      <p>Java business application using <strong>Spring MVC, Spring Data JPA, and Hibernate</strong>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio">Portfolio</a></h3>
-      <p>Interactive web portfolio built with <strong>Angular 20, TypeScript, and Three.js</strong>.</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/ELMAKHTARLAARIF?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-all%20repositories-181717?style=for-the-badge&logo=github" alt="Explore all repositories" />
-  </a>
-</p>
-
-## 📊 GitHub at a Glance
+<h2 align="center">▌ MY TECH ARSENAL</h2>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ELMAKHTARLAARIF&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELMAKHTARLAARIF&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,postgres,mysql&theme=dark" alt="Java backend technology stack" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ELMAKHTARLAARIF&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ELMAKHTARLAARIF&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<img src="https://skillicons.dev/icons?i=ts,angular,threejs,git,github,idea&theme=dark" alt="Frontend and development tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/JUnit_5-Testing-ff3030?style=flat-square&logo=junit5&logoColor=white&labelColor=111111" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/Mockito-Mocking-ff3030?style=flat-square&labelColor=111111" alt="Mockito" />
+<img src="https://img.shields.io/badge/SonarQube-Code_Quality-ff3030?style=flat-square&logo=sonarqube&logoColor=white&labelColor=111111" alt="SonarQube" />
+<img src="https://img.shields.io/badge/SQL-Database-ff3030?style=flat-square&logo=postgresql&logoColor=white&labelColor=111111" alt="SQL" />
 
 </div>
 
-## 📫 Let's Connect
+<details>
+<summary><b>▸ Explore my toolkit</b></summary>
+<br/>
+
+| Area | Technologies |
+|:---|:---|
+| Languages | Java, TypeScript, SQL |
+| Backend | Spring Boot, Spring MVC, Spring Data JPA, Hibernate |
+| Databases | PostgreSQL, H2 |
+| Build | Maven |
+| Testing | JUnit 5, Mockito |
+| Quality | JaCoCo, SonarQube |
+| Frontend | Angular, Three.js |
+
+</details>
+
+---
+
+<h2 align="center">▌ PROJECTS IN THE SPOTLIGHT</h2>
+
+<div align="center">
+
+<a href="https://github.com/ELMAKHTARLAARIF/EventPro">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ELMAKHTARLAARIF&repo=EventPro&theme=dark&bg_color=0d0d0d&title_color=ff3030&icon_color=ff3030&text_color=eeeeee&border_color=5c1111" alt="EventPro repository card" />
+</a>
+<a href="https://github.com/ELMAKHTARLAARIF/Clinic-Manager">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ELMAKHTARLAARIF&repo=Clinic-Manager&theme=dark&bg_color=0d0d0d&title_color=ff3030&icon_color=ff3030&text_color=eeeeee&border_color=5c1111" alt="Clinic Manager repository card" />
+</a>
+<a href="https://github.com/ELMAKHTARLAARIF/GestiCore">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ELMAKHTARLAARIF&repo=GestiCore&theme=dark&bg_color=0d0d0d&title_color=ff3030&icon_color=ff3030&text_color=eeeeee&border_color=5c1111" alt="GestiCore repository card" />
+</a>
+<a href="https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ELMAKHTARLAARIF&repo=Laarif-EL-Makhtar-Portfolio&theme=dark&bg_color=0d0d0d&title_color=ff3030&icon_color=ff3030&text_color=eeeeee&border_color=5c1111" alt="Portfolio repository card" />
+</a>
+
+<br/>
+
+<a href="https://github.com/ELMAKHTARLAARIF?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-ff2020?style=for-the-badge&logo=github&logoColor=white&labelColor=101010" alt="View all projects" />
+</a>
+
+</div>
+
+---
+
+<h2 align="center">▌ GITHUB ACTIVITY // LIVE FEED</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ELMAKHTARLAARIF&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff3030&icon_color=ff3030&text_color=eeeeee&ring_color=ff3030" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELMAKHTARLAARIF&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ff3030&text_color=eeeeee&border_color=5c1111" alt="Most used programming languages" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ELMAKHTARLAARIF&hide_border=true&background=0D0D0D&stroke=5C1111&ring=FF3030&fire=FF3030&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5555&sideLabels=FF5555&dates=999999" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ELMAKHTARLAARIF&bg_color=0d0d0d&color=ff5555&line=ff2020&point=ffffff&area_color=5c1111&area=true&hide_border=true&custom_title=THE%20COMMIT%20TIMELINE" alt="GitHub contribution activity graph" />
+
+</div>
+
+---
+
+<h2 align="center">▌ A DEVELOPER'S MINDSET</h2>
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random developer quote" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1200&color=FF3030&center=true&vCenter=true&width=600&lines=Learn.+Build.+Break.+Improve.;Clean+code+is+a+craft.;Every+commit+is+progress." alt="Animated developer mindset" />
+
+</div>
+
+---
+
+<h2 align="center">▌ CONNECT WITH ME</h2>
 
 <div align="center">
 
 <a href="https://github.com/ELMAKHTARLAARIF">
-  <img src="https://img.shields.io/badge/GitHub-ELMAKHTARLAARIF-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  <img src="https://img.shields.io/badge/GITHUB-Follow_My_Journey-ff2020?style=for-the-badge&logo=github&logoColor=white&labelColor=101010" alt="Follow on GitHub" />
 </a>
 
-<br /><br />
+<br/><br/>
 
-*Always learning. Always building. Focused on writing software that is useful, maintainable, and thoughtfully engineered.*
+**Have an interesting idea or project? Let's build something meaningful.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1e1e,50:260000,100:050505&height=120&section=footer" alt="Black and red footer wave" />
+
+<sub>© El Makhtar Laarif · Built with curiosity, consistency, and code.</sub>
 
 </div>
