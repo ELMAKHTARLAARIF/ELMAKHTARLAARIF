@@ -2,21 +2,17 @@
 
 <img width="100%" src="assets/hero.svg" alt="ELMAKHTAR LAARIF — Java Developer | Backend Developer | Problem Solver. Code. Build. Innovate."/>
 
+<img width="100%" src="assets/terminal.svg" alt="Terminal: whoami, stack, projects and current status"/>
+
 <img width="100%" src="assets/divider.svg" alt=""/>
 
 ## 🔻 TECH STACK
 
 <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,php,laravel,mysql,docker,git,github,vscode&theme=dark" alt="Java, Spring Boot, Angular, TypeScript, PHP, Laravel, MySQL, Docker, Git, GitHub and VS Code"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=ff3030" alt="Java"/>
-<img src="https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=ff3030" alt="Spring Boot"/>
-<img src="https://img.shields.io/badge/Angular-111111?style=for-the-badge&logo=angular&logoColor=ff3030" alt="Angular"/>
-<img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=ff3030" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=ff3030" alt="MySQL"/>
-<img src="https://img.shields.io/badge/PHP_·_Laravel-111111?style=for-the-badge&logo=laravel&logoColor=ff3030" alt="PHP and Laravel"/>
-<img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=ff3030" alt="Docker"/>
+<img width="100%" src="assets/arsenal.svg" alt="The Arsenal: backend, frontend, data and devops tools"/>
 
 <img width="100%" src="assets/divider.svg" alt=""/>
 
@@ -74,6 +70,12 @@ Building JibMeak & more
 
 <div align="center">
 
+<img width="100%" src="assets/languages.svg" alt="Language breakdown by primary language of my public repositories"/>
+
+## 🐍 CONTRIBUTION SNAKE
+
+<img width="100%" src="https://raw.githubusercontent.com/ELMAKHTARLAARIF/ELMAKHTARLAARIF/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph"/>
+
 <img width="100%" src="assets/divider.svg" alt=""/>
 
 ## 🔻 FEATURED PROJECTS
@@ -90,7 +92,8 @@ Event management backend — Java, Gradle, Docker & Jenkins.
 
 [View project →](https://github.com/ELMAKHTARLAARIF/EventPro)
 
-<sub>Java · Docker · Jenkins</sub>
+<img src="https://img.shields.io/github/languages/top/ELMAKHTARLAARIF/EventPro?style=flat-square&color=ff1e2e&labelColor=111111" alt="Top language"/>
+<img src="https://img.shields.io/github/last-commit/ELMAKHTARLAARIF/EventPro?style=flat-square&color=ff1e2e&labelColor=111111" alt="Last commit"/>
 
 </td>
 <td width="25%" valign="top">
@@ -101,7 +104,8 @@ Clinic management system built with Java and SQL.
 
 [View project →](https://github.com/ELMAKHTARLAARIF/Clinic-Manager)
 
-<sub>Java · Spring Boot</sub>
+<img src="https://img.shields.io/github/languages/top/ELMAKHTARLAARIF/Clinic-Manager?style=flat-square&color=ff1e2e&labelColor=111111" alt="Top language"/>
+<img src="https://img.shields.io/github/last-commit/ELMAKHTARLAARIF/Clinic-Manager?style=flat-square&color=ff1e2e&labelColor=111111" alt="Last commit"/>
 
 </td>
 <td width="25%" valign="top">
@@ -112,7 +116,8 @@ Collaborative intercity delivery & purchasing platform with real-time GPS tracki
 
 [View project →](https://github.com/ELMAKHTARLAARIF/JibMeak)
 
-<sub>Spring Boot · Angular</sub>
+<img src="https://img.shields.io/github/languages/top/ELMAKHTARLAARIF/JibMeak?style=flat-square&color=ff1e2e&labelColor=111111" alt="Top language"/>
+<img src="https://img.shields.io/github/last-commit/ELMAKHTARLAARIF/JibMeak?style=flat-square&color=ff1e2e&labelColor=111111" alt="Last commit"/>
 
 </td>
 <td width="25%" valign="top">
@@ -123,11 +128,73 @@ My personal portfolio website showcasing my work.
 
 [View project →](https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio)
 
-<sub>Angular · TypeScript</sub>
+<img src="https://img.shields.io/github/languages/top/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio?style=flat-square&color=ff1e2e&labelColor=111111" alt="Top language"/>
+<img src="https://img.shields.io/github/last-commit/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio?style=flat-square&color=ff1e2e&labelColor=111111" alt="Last commit"/>
 
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>📂 More projects</b> — click to expand</summary>
+
+<br/>
+
+| Project | What it is | Stack |
+|---|---|---|
+| [GestiCore](https://github.com/ELMAKHTARLAARIF/GestiCore) | Business management solution | Java |
+| [Hotel_Management](https://github.com/ELMAKHTARLAARIF/Hotel_Management) | Hotel management system | Java |
+| [covoiturage](https://github.com/ELMAKHTARLAARIF/covoiturage) | Carpooling application | Java |
+| [RSVR_Management](https://github.com/ELMAKHTARLAARIF/RSVR_Management) | Reservation management | Java |
+| [Gestion_restaurant](https://github.com/ELMAKHTARLAARIF/Gestion_restaurant) | Restaurant management | Laravel |
+| [Rarecare](https://github.com/ELMAKHTARLAARIF/Rarecare) | Healthcare platform | Laravel |
+| [EasyColoc](https://github.com/ELMAKHTARLAARIF/EasyColoc) | Flat-sharing management | Laravel |
+| [E-Sport_Event_Manager](https://github.com/ELMAKHTARLAARIF/E-Sport_Event_Manager) | E-sport competition manager | PHP OOP |
+| [Apex_Manager](https://github.com/ELMAKHTARLAARIF/Apex_Manager) | Management application | PHP |
+
+</details>
+
+<details>
+<summary><b>☕ Me, in code</b> — click to expand</summary>
+
+<br/>
+
+```java
+public class ElMakhtarLaarif extends Developer {
+
+    private final String location  = "Morocco 🇲🇦";
+    private final String[] stack   = {"Java", "Spring Boot", "Angular",
+                                      "TypeScript", "PHP/Laravel", "MySQL", "Docker"};
+    private String currentlyBuilding = "JibMeak — intercity delivery platform";
+
+    @Override
+    public void dailyRoutine() {
+        learn();
+        build();
+        ship();
+        repeat();
+    }
+
+    public boolean openToCollaboration() {
+        return true;
+    }
+}
+```
+
+</details>
+
+## 🔻 HOW I BUILD
+
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#140309','primaryBorderColor':'#ff1e2e','primaryTextColor':'#f2f2f2','lineColor':'#ff3040','secondaryColor':'#0d0508','tertiaryColor':'#0d0508'}}}%%
+flowchart LR
+    A[🎨 Angular<br/>Frontend] -->|REST API| B[☕ Spring Boot<br/>Backend]
+    B --> C[(🗄️ MySQL<br/>Database)]
+    B --> D[🐳 Docker]
+    D --> E[🔧 Jenkins CI]
+    E --> F[🚀 Deploy]
+    G[🐘 Laravel<br/>Projects] --> C
+```
 
 <div align="center">
 
@@ -137,7 +204,7 @@ My personal portfolio website showcasing my work.
 
 <a href="https://github.com/ELMAKHTARLAARIF"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://github.com/ELMAKHTARLAARIF?tab=repositories"><img src="https://img.shields.io/badge/Repositories-ff1e2e?style=for-the-badge&logo=github&logoColor=white&labelColor=101010" alt="Repositories"/></a>
-<a href="https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio"><img src="https://img.shields.io/badge/Portfolio-ff1e2e?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101010" alt="Portfolio"/></a>
+<a href="https://github.com/ELMAKHTARLAARIF/Laarif-EL-Makhtar-Portfolio"><img src="https://img.shields.io/badge/Portfolio-ff1e2e?style=for-the-badge&logo=angular&logoColor=white&labelColor=101010" alt="Portfolio"/></a>
 
 <sub>© ELMAKHTARLAARIF · Built with curiosity, consistency, and code.</sub>
 

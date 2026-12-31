@@ -42,6 +42,10 @@
     .t1{animation:line1 9s ease-in-out infinite}.t2{animation:line2 9s ease-in-out infinite}.t3{animation:line3 9s ease-in-out infinite}
     .p{animation:rise 6s linear infinite}
     .ring{animation:ringpulse 2.6s ease-out infinite}
+    @keyframes glitch1{0%,91%,94%,100%{transform:translate(0,0);opacity:0}92%{transform:translate(-4px,2px);opacity:.75}93%{transform:translate(4px,-2px);opacity:.75}}
+    @keyframes glitch2{0%,91%,94%,100%{transform:translate(0,0);opacity:0}92%{transform:translate(4px,-1px);opacity:.6}93%{transform:translate(-4px,1px);opacity:.6}}
+    .glitch1{animation:glitch1 4.5s steps(1) infinite}
+    .glitch2{animation:glitch2 4.5s steps(1) infinite}
   </style>
 </defs>
 
@@ -97,6 +101,8 @@
   </g>
 
   <!-- name -->
+  <text class="name glitch1" x="425" y="98" fill="#ff1e2e" opacity="0">ELMAKHTARLAARIF</text>
+  <text class="name glitch2" x="425" y="98" fill="#ffffff" opacity="0">ELMAKHTARLAARIF</text>
   <text class="name" x="425" y="98" fill="#ffffff">ELMAKHTAR<tspan fill="#ff1e2e">LAARIF</tspan></text>
   <text class="sub" x="428" y="140" fill="#f2f2f2">Java Developer <tspan fill="#ff1e2e">|</tspan> Backend Developer <tspan fill="#ff1e2e">|</tspan> Problem Solver</text>
 

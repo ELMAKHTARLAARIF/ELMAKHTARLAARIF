@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Language breakdown by primary language of public repositories">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0b10"/><stop offset=".6" stop-color="#050505"/><stop offset="1" stop-color="#1a0006"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+
+  <style>
+    @keyframes dashmove{to{stroke-dashoffset:-240}}
+    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    .borderline{stroke-dasharray:120 120;animation:dashmove 6s linear infinite}
+    .dotpulse{animation:pulse 1.8s ease-in-out infinite}
+
+    .head{font:800 24px 'Segoe UI',Arial,sans-serif;letter-spacing:2px}
+    .lab{font:600 19px 'Segoe UI',Arial,sans-serif}
+    .val{font:600 16px 'Consolas','Courier New',monospace}
+    .big{font:800 44px 'Segoe UI',Arial,sans-serif}
+    .small{font:600 15px 'Segoe UI',Arial,sans-serif;letter-spacing:1px}
+    @keyframes segin{from{opacity:0}to{opacity:1}}
+    @keyframes barin{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .seg{animation:segin 1s ease both}
+    .bar{transform-box:fill-box;transform-origin:left center;animation:barin 1.4s ease both}
+  </style>
+</defs>
+<rect width="1200" height="380" fill="url(#bg)"/>
+<text class="head" x="56" y="46" fill="#ffffff">» LANGUAGE <tspan fill="#ff1e2e">BREAKDOWN</tspan></text>
+<text class="small" x="430" y="46" fill="#9a8f93">by primary language of my public repositories</text>
+<circle cx="215" cy="203" r="118" fill="none" stroke="#1a0a0e" stroke-width="42"/>
+<g transform="translate(0,28)"><circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#ff1e2e" stroke-width="42" stroke-dasharray="271.6 469.8" stroke-dashoffset="0.0" transform="rotate(-90 215 175)" style="animation-delay:0.0s"/>
+<circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#ff5a3c" stroke-width="42" stroke-dasharray="189.2 552.2" stroke-dashoffset="-274.6" transform="rotate(-90 215 175)" style="animation-delay:0.18s"/>
+<circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#c40d27" stroke-width="42" stroke-dasharray="79.4 662.0" stroke-dashoffset="-466.8" transform="rotate(-90 215 175)" style="animation-delay:0.36s"/>
+<circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#ff8a94" stroke-width="42" stroke-dasharray="51.9 689.5" stroke-dashoffset="-549.2" transform="rotate(-90 215 175)" style="animation-delay:0.54s"/>
+<circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#8d0f20" stroke-width="42" stroke-dasharray="51.9 689.5" stroke-dashoffset="-604.1" transform="rotate(-90 215 175)" style="animation-delay:0.72s"/>
+<circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#e8e2e4" stroke-width="42" stroke-dasharray="51.9 689.5" stroke-dashoffset="-659.0" transform="rotate(-90 215 175)" style="animation-delay:0.8999999999999999s"/>
+<circle class="seg" cx="215" cy="175" r="118" fill="none" stroke="#5c0a16" stroke-width="42" stroke-dasharray="24.5 717.0" stroke-dashoffset="-714.0" transform="rotate(-90 215 175)" style="animation-delay:1.08s"/>
+</g>
+<text class="big" x="215" y="217" text-anchor="middle" fill="#ffffff">27</text>
+<text class="small" x="215" y="245" text-anchor="middle" fill="#ff8a94">PUBLIC REPOS</text>
+<text class="lab" x="430" y="80" fill="#eeeeee">PHP / Laravel</text><rect x="620" y="64" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="64" width="380" height="18" rx="9" fill="#ff1e2e" style="animation-delay:0.0s"/><text class="val" x="1020" y="80" fill="#ff8a94">10 repos · 37%</text>
+<text class="lab" x="430" y="120" fill="#eeeeee">Java</text><rect x="620" y="104" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="104" width="266" height="18" rx="9" fill="#ff5a3c" style="animation-delay:0.18s"/><text class="val" x="1020" y="120" fill="#ff8a94">7 repos · 26%</text>
+<text class="lab" x="430" y="160" fill="#eeeeee">HTML</text><rect x="620" y="144" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="144" width="114" height="18" rx="9" fill="#c40d27" style="animation-delay:0.36s"/><text class="val" x="1020" y="160" fill="#ff8a94">3 repos · 11%</text>
+<text class="lab" x="430" y="200" fill="#eeeeee">TypeScript</text><rect x="620" y="184" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="184" width="76" height="18" rx="9" fill="#ff8a94" style="animation-delay:0.54s"/><text class="val" x="1020" y="200" fill="#ff8a94">2 repos · 7%</text>
+<text class="lab" x="430" y="240" fill="#eeeeee">C</text><rect x="620" y="224" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="224" width="76" height="18" rx="9" fill="#8d0f20" style="animation-delay:0.72s"/><text class="val" x="1020" y="240" fill="#ff8a94">2 repos · 7%</text>
+<text class="lab" x="430" y="280" fill="#eeeeee">CSS</text><rect x="620" y="264" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="264" width="76" height="18" rx="9" fill="#e8e2e4" style="animation-delay:0.8999999999999999s"/><text class="val" x="1020" y="280" fill="#ff8a94">2 repos · 7%</text>
+<text class="lab" x="430" y="320" fill="#eeeeee">JavaScript</text><rect x="620" y="304" width="380" height="18" rx="9" fill="#1a0a0e"/><rect class="bar" x="620" y="304" width="38" height="18" rx="9" fill="#5c0a16" style="animation-delay:1.08s"/><text class="val" x="1020" y="320" fill="#ff8a94">1 repos · 4%</text>
+
+<rect x="4" y="4" width="1192" height="372" rx="18" fill="none" stroke="#3d000a" stroke-width="3"/><rect class="borderline" x="4" y="4" width="1192" height="372" rx="18" fill="none" stroke="#ff1e2e" stroke-width="3" opacity=".8"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Terminal: whoami, stack, projects and current status of Elmakhtar Laarif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0b10"/><stop offset=".6" stop-color="#050505"/><stop offset="1" stop-color="#1a0006"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+
+  <style>
+    @keyframes dashmove{to{stroke-dashoffset:-240}}
+    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    .borderline{stroke-dasharray:120 120;animation:dashmove 6s linear infinite}
+    .dotpulse{animation:pulse 1.8s ease-in-out infinite}
+
+    .title{font:600 17px 'Consolas','Courier New',monospace;letter-spacing:1px}
+    .cmd{font:700 20px 'Consolas','Courier New',monospace}
+    .out{font:19px 'Consolas','Courier New',monospace}
+    @keyframes rowin{0%{opacity:0;transform:translateX(-10px)}4%,94%{opacity:1;transform:translateX(0)}99%,100%{opacity:0}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .row{animation:rowin 11s ease-in-out infinite backwards}
+    .cursor{animation:blink 1s steps(1) infinite}
+  </style>
+</defs>
+<rect width="1200" height="330" fill="url(#bg)"/>
+<path d="M4 22 a18 18 0 0 1 18-18 h1156 a18 18 0 0 1 18 18 v26 H4Z" fill="#140309"/>
+<circle cx="40" cy="26" r="7" fill="#ff1e2e"/><circle cx="66" cy="26" r="7" fill="#5c0a16"/><circle cx="92" cy="26" r="7" fill="#5c0a16"/>
+<text class="title" x="600" y="32" text-anchor="middle" fill="#ff8a94">elmakhtar@github: ~/profile</text>
+<g class="row" style="animation-delay:0.0s"><text class="cmd" x="56" y="86" fill="#ff3040">$ whoami</text><text class="out" x="56" y="113" fill="#e8e8e8">elmakhtar-laarif — backend developer — Morocco</text></g>
+<g class="row" style="animation-delay:1.6s"><text class="cmd" x="56" y="142" fill="#ff3040">$ cat stack.txt</text><text class="out" x="56" y="169" fill="#e8e8e8">Java · Spring Boot · Angular · TypeScript · PHP/Laravel · MySQL · Docker</text></g>
+<g class="row" style="animation-delay:3.2s"><text class="cmd" x="56" y="198" fill="#ff3040">$ ls ~/projects | head -4</text><text class="out" x="56" y="225" fill="#e8e8e8">JibMeak/   EventPro/   Clinic-Manager/   Portfolio/</text></g>
+<g class="row" style="animation-delay:4.800000000000001s"><text class="cmd" x="56" y="254" fill="#ff3040">$ ./status --now</text><text class="out" x="56" y="281" fill="#e8e8e8">building JibMeak · open to interesting projects &amp; collaboration</text></g>
+
+<text class="cmd" x="56" y="312" fill="#ff3040">$ <tspan class="cursor" fill="#ff1e2e">▌</tspan></text>
+<rect x="4" y="4" width="1192" height="322" rx="18" fill="none" stroke="#3d000a" stroke-width="3"/><rect class="borderline" x="4" y="4" width="1192" height="322" rx="18" fill="none" stroke="#ff1e2e" stroke-width="3" opacity=".8"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Tech arsenal grouped by backend, frontend, data and devops">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0b10"/><stop offset=".6" stop-color="#050505"/><stop offset="1" stop-color="#1a0006"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+
+  <style>
+    @keyframes dashmove{to{stroke-dashoffset:-240}}
+    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    .borderline{stroke-dasharray:120 120;animation:dashmove 6s linear infinite}
+    .dotpulse{animation:pulse 1.8s ease-in-out infinite}
+
+    .head{font:800 24px 'Segoe UI',Arial,sans-serif;letter-spacing:2px}
+    .gname{font:800 19px 'Segoe UI',Arial,sans-serif;letter-spacing:2px}
+    .chip{font:600 19px 'Segoe UI',Arial,sans-serif}
+  </style>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<text class="head" x="56" y="46" fill="#ffffff">» THE <tspan fill="#ff1e2e">ARSENAL</tspan></text>
+<text class="gname" x="56" y="104" fill="#ff3040">BACKEND</text>
+<g><rect x="330" y="76" width="100.0" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="352" cy="97" r="5" fill="#ff1e2e"/><text class="chip" x="368" y="104" fill="#f2f2f2">Java</text></g>
+<g><rect x="446.0" y="76" width="180.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="468.0" cy="97" r="5" fill="#ff1e2e"/><text class="chip" x="484.0" y="104" fill="#f2f2f2">Spring Boot</text></g>
+<g><rect x="642.5" y="76" width="88.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="664.5" cy="97" r="5" fill="#ff1e2e"/><text class="chip" x="680.5" y="104" fill="#f2f2f2">PHP</text></g>
+<g><rect x="747.0" y="76" width="134.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="769.0" cy="97" r="5" fill="#ff1e2e"/><text class="chip" x="785.0" y="104" fill="#f2f2f2">Laravel</text></g>
+<g><rect x="897.5" y="76" width="157.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="919.5" cy="97" r="5" fill="#ff1e2e"/><text class="chip" x="935.5" y="104" fill="#f2f2f2">REST APIs</text></g>
+<text class="gname" x="56" y="196" fill="#ff3040">FRONTEND</text>
+<g><rect x="330" y="168" width="134.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="352" cy="189" r="5" fill="#ff1e2e"/><text class="chip" x="368" y="196" fill="#f2f2f2">Angular</text></g>
+<g><rect x="480.5" y="168" width="169.0" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="502.5" cy="189" r="5" fill="#ff1e2e"/><text class="chip" x="518.5" y="196" fill="#f2f2f2">TypeScript</text></g>
+<g><rect x="665.5" y="168" width="169.0" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="687.5" cy="189" r="5" fill="#ff1e2e"/><text class="chip" x="703.5" y="196" fill="#f2f2f2">JavaScript</text></g>
+<g><rect x="850.5" y="168" width="111.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="872.5" cy="189" r="5" fill="#ff1e2e"/><text class="chip" x="888.5" y="196" fill="#f2f2f2">HTML5</text></g>
+<g><rect x="978.0" y="168" width="100.0" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="1000.0" cy="189" r="5" fill="#ff1e2e"/><text class="chip" x="1016.0" y="196" fill="#f2f2f2">CSS3</text></g>
+<text class="gname" x="56" y="288" fill="#ff3040">DATA &amp; DEVOPS</text>
+<g><rect x="330" y="260" width="111.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="352" cy="281" r="5" fill="#ff1e2e"/><text class="chip" x="368" y="288" fill="#f2f2f2">MySQL</text></g>
+<g><rect x="457.5" y="260" width="123.0" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="479.5" cy="281" r="5" fill="#ff1e2e"/><text class="chip" x="495.5" y="288" fill="#f2f2f2">Docker</text></g>
+<g><rect x="596.5" y="260" width="134.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="618.5" cy="281" r="5" fill="#ff1e2e"/><text class="chip" x="634.5" y="288" fill="#f2f2f2">Jenkins</text></g>
+<g><rect x="747.0" y="260" width="88.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="769.0" cy="281" r="5" fill="#ff1e2e"/><text class="chip" x="785.0" y="288" fill="#f2f2f2">Git</text></g>
+<g><rect x="851.5" y="260" width="123.0" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="873.5" cy="281" r="5" fill="#ff1e2e"/><text class="chip" x="889.5" y="288" fill="#f2f2f2">GitHub</text></g>
+<g><rect x="990.5" y="260" width="134.5" height="42" rx="21" fill="#0d0508" stroke="#8d0f20" stroke-width="2"/><circle class="dotpulse" cx="1012.5" cy="281" r="5" fill="#ff1e2e"/><text class="chip" x="1028.5" y="288" fill="#f2f2f2">Postman</text></g>
+
+<rect x="4" y="4" width="1192" height="352" rx="18" fill="none" stroke="#3d000a" stroke-width="3"/><rect class="borderline" x="4" y="4" width="1192" height="352" rx="18" fill="none" stroke="#ff1e2e" stroke-width="3" opacity=".8"/>
+</svg>
