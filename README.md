@@ -72,10 +72,7 @@ Building JibMeak & more
 
 <img width="100%" src="assets/languages.svg" alt="Language breakdown by primary language of my public repositories"/>
 
-## 🐍 CONTRIBUTION SNAKE
-
-<img width="100%" src="https://raw.githubusercontent.com/ELMAKHTARLAARIF/ELMAKHTARLAARIF/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph"/>
-
+<!-- Contribution snake: add .github/workflows/snake.yml, then re-enable this section -->
 <img width="100%" src="assets/divider.svg" alt=""/>
 
 ## 🔻 FEATURED PROJECTS
