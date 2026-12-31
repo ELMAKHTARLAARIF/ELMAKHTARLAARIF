@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#160000"/><stop offset=".55" stop-color="#080808"/><stop offset="1" stop-color="#240000"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#ff5555"/><stop offset="1" stop-color="#9b0000"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="720" rx="34" fill="url(#bg)"/>
+<path d="M35 540 L35 110 Q360 -25 685 110 L685 540" fill="none" stroke="#6f0000" stroke-width="3"/>
+<circle cx="360" cy="290" r="222" fill="#4d0000" opacity=".24"/>
+<circle cx="360" cy="290" r="195" fill="none" stroke="#ff2020" stroke-width="2" opacity=".6" filter="url(#glow)"/>
+<!-- hood -->
+<path d="M150 602 Q113 420 170 225 Q212 74 355 65 Q518 69 559 233 Q602 408 566 602 L510 652 L206 652Z" fill="#080808" stroke="#b40000" stroke-width="10"/>
+<path d="M185 520 Q165 334 214 205 Q253 105 357 96 Q468 104 510 217 Q548 326 525 521 Q462 453 355 450 Q246 452 185 520Z" fill="#171717" stroke="#ff3030" stroke-width="5"/>
+<!-- hair -->
+<path d="M195 292 Q192 141 323 105 Q420 82 488 170 L530 286 L475 250 L454 307 L416 258 L383 317 L342 268 L298 321 L275 267 L224 335Z" fill="#050505" stroke="#6f1111" stroke-width="6"/>
+<path d="M221 278 Q276 164 393 142 Q444 138 489 194" fill="none" stroke="#3b3b3b" stroke-width="12"/>
+<!-- face -->
+<path d="M245 279 Q355 213 472 282 L450 414 Q420 475 356 486 Q285 463 258 409Z" fill="#c28d80" stroke="#590000" stroke-width="7"/>
+<!-- mask -->
+<path d="M245 352 Q355 321 471 352 L450 454 Q358 508 265 447Z" fill="#080808" stroke="#c00000" stroke-width="7"/>
+<path d="M279 355 L340 368 L316 390 L270 385Z M378 368 L438 354 L444 384 L399 391Z" fill="#ff3030" filter="url(#glow)"/>
+<path d="M340 370 L379 370" stroke="#ff7777" stroke-width="5"/>
+<!-- jacket shoulders -->
+<path d="M180 578 Q215 483 292 463 L355 514 L421 462 Q505 480 545 578 L568 655 L152 655Z" fill="#101010" stroke="#a00000" stroke-width="8"/>
+<path d="M292 465 L355 514 L421 462 L455 655 L263 655Z" fill="#1c1c1c" stroke="#5d0000" stroke-width="4"/>
+<path d="M354 516 L354 650" stroke="#ff2020" stroke-width="5"/>
+<path d="M208 557 L281 530 M502 557 L432 530" stroke="#ff3030" stroke-width="6"/>
+<circle cx="355" cy="578" r="18" fill="#a90000" stroke="#ff5555" stroke-width="4"/>
+<text x="360" y="690" fill="#ff3030" font-family="monospace" font-size="24" text-anchor="middle" letter-spacing="5">JAVA // BACKEND</text>
+<path d="M55 80 H170 M550 80 H665 M55 625 H120 M600 625 H665" stroke="#ff2020" stroke-width="4"/>
+<text x="360" y="48" fill="#fff" font-family="monospace" font-size="22" text-anchor="middle" letter-spacing="6">ELMAKHTARLAARIF</text>
+</svg>
