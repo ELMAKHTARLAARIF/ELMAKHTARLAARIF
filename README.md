@@ -30,6 +30,8 @@
 
 <div align="center">
 
+<img width="220" src="assets/red-agent.svg" alt="Custom black and red cyberpunk developer mascot" />
+
 > **I don't just write code. I build solutions.**
 
 I'm El Makhtar Laarif, a developer focused on **Java, backend engineering, and database-driven applications**. I enjoy transforming ideas and requirements into practical software, building clear application structures, and improving code quality through testing and thoughtful design.
@@ -120,7 +122,9 @@ I'm El Makhtar Laarif, a developer focused on **Java, backend engineering, and d
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ELMAKHTARLAARIF&bg_color=0d0d0d&color=ff5555&line=ff2020&point=ffffff&area_color=5c1111&area=true&hide_border=true&custom_title=THE%20COMMIT%20TIMELINE" alt="GitHub contribution activity graph" />
+<img width="98%" src="assets/yearly-commits.svg" alt="GitHub commits grouped by calendar year" />
+
+<sub>Commit contributions by calendar year · refreshed automatically every week.</sub>
 
 </div>
 
