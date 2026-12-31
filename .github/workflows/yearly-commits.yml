@@ -1,0 +1,32 @@
+name: Refresh yearly commit chart
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/scripts/yearly_commits.py"
+      - ".github/workflows/yearly-commits.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+      - name: Generate yearly chart from GitHub contributions
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ELMAKHTARLAARIF
+        run: python .github/scripts/yearly_commits.py
+      - name: Commit updated chart
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/yearly-commits.svg
+          git diff --cached --quiet || git commit -m "chore: refresh yearly commit chart"
+          git push
